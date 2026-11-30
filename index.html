@@ -364,6 +364,13 @@
         case '/conversations': return json({ items: [], nextCursor: null });
         case '/contacts/ai/status': return json({ available: false });
         case '/tags': return json({ tags });
+        case '/governance/locks': return json({
+          canUnlock: true,
+          items: [
+            { resourceType: 'project', id: projects[0].id, name: projects[0].name, lockedAt: instant(-2), lockedByName: '演示总管理员', reason: '终版展陈方案归档保护' },
+            { resourceType: 'file', id: documents[0].id, name: documents[0].name, lockedAt: instant(-1), lockedByName: '演示总管理员', reason: '财务核销终稿锁定' },
+          ],
+        });
         case '/dispatch/inbox': return json({
           items: dispatch.filter(row => query.get('filter') === 'past' ? row.progress === 'done' : row.progress === 'open'), nextCursor: null,
         });
@@ -446,7 +453,7 @@
   }, true);
 })();
 </script>
-    <script type="module" crossorigin src="/assets/museum-DjoW1Z3K.js"></script>
+    <script type="module" crossorigin src="/assets/museum-DzbOssOr.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/museum-zxNnNNtq.css">
   </head>
   <body>
