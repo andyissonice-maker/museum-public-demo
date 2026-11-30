@@ -1,9 +1,9 @@
 {
   "chunks": [
     {
-      "file": "assets/museum-BAcdHmQx.js",
+      "file": "assets/museum-DjoW1Z3K.js",
       "css": [
-        "assets/museum-CdSRxgOs.css"
+        "assets/museum-zxNnNNtq.css"
       ],
       "modules": [
         {
@@ -546,7 +546,7 @@
         },
         {
           "source": "harness/apps/web/src/museum/wechat.css",
-          "sha256": "f3ad6ba81c8ff24d058d5a05a45a5bc1a5e40ebada68a239ee8c33253838eb1d",
+          "sha256": "03803e446d59687f7804f58719abe6fab2977611cd2fc5b87cff0756ab074ef6",
           "owner": "harness/apps/web/src/museum"
         },
         {
@@ -697,7 +697,7 @@
       ]
     },
     {
-      "file": "assets/calendar-BCNwDkKE.js",
+      "file": "assets/calendar-DA58W_Z7.js",
       "css": [
         "assets/calendar-Db0mjlPZ.css"
       ],
@@ -825,7 +825,7 @@
       ]
     },
     {
-      "file": "assets/files-Bf5g9wWK.js",
+      "file": "assets/files-BBAgoUyi.js",
       "css": [],
       "modules": [
         {
@@ -976,7 +976,7 @@
       ]
     },
     {
-      "file": "assets/contacts-C1-e2LXF.js",
+      "file": "assets/contacts-Cf5TFIMH.js",
       "css": [],
       "modules": [
         {
@@ -1048,7 +1048,7 @@
       ]
     },
     {
-      "file": "assets/finance-tm3WDf4K.js",
+      "file": "assets/finance-Dwnp5yap.js",
       "css": [],
       "modules": [
         {
@@ -1064,18 +1064,18 @@
       ]
     },
     {
-      "file": "assets/wechat-Cdbq0qLJ.js",
+      "file": "assets/wechat-C6Z8nRgh.js",
       "css": [],
       "modules": [
         {
           "source": "harness/apps/web/src/museum/wechat.tsx",
-          "sha256": "f874d10e8b42bda52726d7ab887075780ea91af235fa4838b5b8d66c9a2b1fac",
+          "sha256": "95bbd73730128a39cf72801540edede6076355965641fb7c1d1304f89795977d",
           "owner": "harness/apps/web/src/museum"
         }
       ]
     },
     {
-      "file": "assets/photos-BUmUTksX.js",
+      "file": "assets/photos-nIUaxn6A.js",
       "css": [],
       "modules": [
         {
@@ -1111,7 +1111,7 @@
       ]
     },
     {
-      "file": "assets/resource-tags-Dh4LU4zD.js",
+      "file": "assets/resource-tags-B686r3mv.js",
       "css": [],
       "modules": [
         {
@@ -1122,7 +1122,7 @@
       ]
     },
     {
-      "file": "assets/tasks-XNCQW11g.js",
+      "file": "assets/tasks-M5B3KZSG.js",
       "css": [],
       "modules": [
         {
@@ -1133,7 +1133,7 @@
       ]
     },
     {
-      "file": "assets/notices-B8UKPMoF.js",
+      "file": "assets/notices-xJmd_nPN.js",
       "css": [],
       "modules": [
         {
@@ -1154,7 +1154,7 @@
       ]
     },
     {
-      "file": "assets/account-gLHDr581.js",
+      "file": "assets/account-oDOdktBR.js",
       "css": [],
       "modules": [
         {
@@ -1185,7 +1185,7 @@
       ]
     },
     {
-      "file": "assets/projects-DtNsjJlC.js",
+      "file": "assets/projects-BtyBJgRK.js",
       "css": [],
       "modules": [
         {
@@ -1211,7 +1211,7 @@
       ]
     },
     {
-      "file": "assets/museum-frame-GrFgIx-e.js",
+      "file": "assets/museum-frame-KLikhfZK.js",
       "css": [],
       "modules": [
         {
@@ -1222,7 +1222,7 @@
       ]
     },
     {
-      "file": "assets/tasks-detail-BBWjqv6u.js",
+      "file": "assets/tasks-detail-BnFX-PWG.js",
       "css": [],
       "modules": [
         {
@@ -1243,7 +1243,7 @@
       ]
     },
     {
-      "file": "assets/intake-2lBaVYyH.js",
+      "file": "assets/intake-6vU51sxp.js",
       "css": [],
       "modules": [
         {
@@ -1254,7 +1254,7 @@
       ]
     },
     {
-      "file": "assets/twentyfirst-4-2mecNw.js",
+      "file": "assets/twentyfirst-ArcdTFKf.js",
       "css": [],
       "modules": [
         {
@@ -1265,7 +1265,7 @@
       ]
     },
     {
-      "file": "assets/admin-Cu6qIQBw.js",
+      "file": "assets/admin-B2yggYnM.js",
       "css": [
         "assets/admin-CqQ4DQc2.css"
       ],
@@ -1393,7 +1393,7 @@
       ]
     },
     {
-      "file": "assets/governance-widgets-B4KOqs4S.js",
+      "file": "assets/governance-widgets-BUnQKma4.js",
       "css": [],
       "modules": [
         {
@@ -1404,7 +1404,7 @@
       ]
     },
     {
-      "file": "assets/design-system-page-Bop-rYJv.js",
+      "file": "assets/design-system-page-BzUrPifP.js",
       "css": [],
       "modules": [
         {
@@ -1415,7 +1415,7 @@
       ]
     },
     {
-      "file": "assets/assistant-page-CFsL4CiG.js",
+      "file": "assets/assistant-page-DjPIzHTH.js",
       "css": [
         "assets/assistant-page-C68AWvjU.css"
       ],
@@ -1438,7 +1438,7 @@
       ]
     },
     {
-      "file": "assets/file-preview-pdf-ClB_hIdW.js",
+      "file": "assets/file-preview-pdf-UfmK5ia8.js",
       "css": [],
       "modules": [
         {
@@ -4939,32 +4939,32 @@
     "assets/quickjs-eval-CRWuirmK.js": "fe7930418e869791ce892567dbd0bc4698152b7e550b5cefa553992c56ddc325",
     "assets/quickjs-eval-zJSp5SB4.wasm": "7bcacc9f22cacf7e9b23866d2a6d1639693d40c7f144e41b7c69ed37ba9cbe8f",
     "assets/pdf.worker.min-Dswkl-cV.mjs": "8ab0e5e30031b4a06ecfddd5ae9562f0227f830ee7ec9ed1a968b134243d2386",
-    "assets/museum-CdSRxgOs.css": "ec37e80318e67990b7dab4dcc0410c6e243804d387a82027a0be5a6b08598697",
+    "assets/museum-zxNnNNtq.css": "edafd5331d0facb90012e18f8cf16e1c9ddfe913a1ad6770c360f168a5c1f878",
     "assets/calendar-Db0mjlPZ.css": "0b0dafcd91020da2d8b62d99cb76c648a3d165f23762fc1d27339f2fbbdcf306",
     "assets/admin-CqQ4DQc2.css": "15fb337b0e30138951b705c39f4228e50e3ac8a0ac20db4afbbcb56bdd4a69c0",
     "assets/assistant-page-C68AWvjU.css": "69d84cf35c943b3bf701762244f3bed4f535f28c45fb790b4189092c27559fc6",
-    "assets/museum-BAcdHmQx.js": "6c581379aba7f155109ad94d8b7ba17560880eb9f5c4968d179d2fd3f051af09",
-    "assets/calendar-BCNwDkKE.js": "5ccda8ccd81b0ad0f89a4fc166391adacf546def4756a614e5ca1d1b45398ca5",
-    "assets/files-Bf5g9wWK.js": "556901df3ce3bfebbd31cb44646babdc31a75eaa7fbe4c503db4ee744841fddf",
-    "assets/contacts-C1-e2LXF.js": "2297486c56d69659df41ea8738fb1a604b611c679cbde8b1b9707d7e41f580d6",
+    "assets/museum-DjoW1Z3K.js": "9357ec448e1263bd538f79c5a4026fe60e51ab3bde2a21ac9dede73a67a87f46",
+    "assets/calendar-DA58W_Z7.js": "9f108d13c5f2c3c9de349fa7776a44f3da1fc4bf08caaaa53b5c925310d877fe",
+    "assets/files-BBAgoUyi.js": "d149737c4ab3b75957679c06a8b5320d961601d59667e934a6d256a86439d0a5",
+    "assets/contacts-Cf5TFIMH.js": "72a220f4b4b716609e0fb1f4e16dc333b54861bf47fad0259a36bff1eb079128",
     "assets/api-Te56Z5iG.js": "9e61f506057b042f6d9f644429c733c450c7eff6720f0f162bc883c5dc9295c5",
-    "assets/finance-tm3WDf4K.js": "1163640246e54eeb0182554fecfa32d1fd193da353569e8c45e65b205d3c3d00",
-    "assets/wechat-Cdbq0qLJ.js": "d82b10df5cbe928b7d51875f9c86e7b87a0045721dc58188da633ce9b21634f0",
-    "assets/photos-BUmUTksX.js": "310be55a1f2f72e74f20c146ec04f8d45b7187408d3d4ed74782fd6c9d521259",
-    "assets/resource-tags-Dh4LU4zD.js": "d7b69013103c3ed7b97a989aac983def97ca1065c18c598153d938563a503206",
-    "assets/tasks-XNCQW11g.js": "bdccb166affab45d81745d6379a6ae2bdcb95e18202c037b098542ca2bb77478",
-    "assets/notices-B8UKPMoF.js": "2d66275e6f83158f1a9dcb4aa8ed7d8320907dfdeb25a8d696487e86e3687bcb",
-    "assets/account-gLHDr581.js": "7f0f89464263427602218634f77cba556c08a209e4dcea96fee1b3df596bf799",
-    "assets/projects-DtNsjJlC.js": "c57c64f15937ac47830f2ff37c2be84bb967af8aec867a07052b5e90b88e325d",
-    "assets/museum-frame-GrFgIx-e.js": "ab0465d8ba2d6b9984b6d2df28b3b2404a7f60f831e223a0982a3b96a22a1803",
-    "assets/tasks-detail-BBWjqv6u.js": "3d8571ff0c035c357a740300ece31ecc87962342c65db20500f7166d7de3b46b",
-    "assets/intake-2lBaVYyH.js": "f7d1d7736a78e799b4953ce590daa71bb99fa4bf0d13ba4122cfe38c9866f12d",
-    "assets/twentyfirst-4-2mecNw.js": "4f8022e3de4b01dedcdabc10f41be7821fcfc85f94c171c8513c233fcc865a4f",
-    "assets/admin-Cu6qIQBw.js": "7c99d942361de8078f2b6349677e4687ea4e7dc37fd2b3106837649717035bed",
-    "assets/governance-widgets-B4KOqs4S.js": "8ed04b8cc797fbdce6f01264642b40640e4444bd33ae3b9aa7e6ff79e1a332db",
-    "assets/design-system-page-Bop-rYJv.js": "c4eb3f7f4308168c9423e49260c9b6306dcc84e135313f608a405090335d0ba0",
-    "assets/assistant-page-CFsL4CiG.js": "47b8dac4542b45763c7801cb228f9d8349cb826ac5784e25a6963c7dcbce002f",
-    "assets/file-preview-pdf-ClB_hIdW.js": "e69013e211eb24b45ce3b5063c306fd61e9cbc1fa4d10074f35758f8ecdf53ee",
+    "assets/finance-Dwnp5yap.js": "742a3fe446df2a6ae3a3604f86d3d390cdf0e7525ff575bc84a46e818d7afb8c",
+    "assets/wechat-C6Z8nRgh.js": "b18a39b98bdfe5118a16eafc36c993ff894fea75d695c271081a793a6cb1e1c8",
+    "assets/photos-nIUaxn6A.js": "6a608bff108e077c033e58912c201376f6d076bd7ac424044bab961fea0030d9",
+    "assets/resource-tags-B686r3mv.js": "86808c68f6506d15313e29539111ceec7e54a399b4adb880051cc7b2d381a84e",
+    "assets/tasks-M5B3KZSG.js": "49f4f6473ace1ca6ee4de05fc35da049c3782cd72fea2ff0b93fc77d2a4ae1ff",
+    "assets/notices-xJmd_nPN.js": "8cd7a9bb1ca549ca9b8a95d8d382d56a9a3dc7973f570b05c55fae8fd68fc2a9",
+    "assets/account-oDOdktBR.js": "57de847bae9901a631f8520b9495480692116fb4a514acc35d090c3c4f27ea39",
+    "assets/projects-BtyBJgRK.js": "8c8b8df0d6b0dc633c48f7b703ace39479a8c3061d97f4c22eb07712b926fb9b",
+    "assets/museum-frame-KLikhfZK.js": "725ffb7866aa9435eae25d409b4d4dc5785b43e27a210e71514efae09ac7c917",
+    "assets/tasks-detail-BnFX-PWG.js": "25f1c1fca5c764e5a3fd9b4c4a13df1cd72a97a9582b07362992929518fe5a33",
+    "assets/intake-6vU51sxp.js": "8a288bec8fdd457e95744725c8a7535f5578c42e654cd3cfae88c8d502662c94",
+    "assets/twentyfirst-ArcdTFKf.js": "939f3c9ef4bb902ff94f617ad5c484c1e8b707c3f90a26d917f95ed6715c5c48",
+    "assets/admin-B2yggYnM.js": "44943f221e638334e1ca822e5a534031718337ec0f96ae9f6ca7047fddc3ae93",
+    "assets/governance-widgets-BUnQKma4.js": "6194ee94455d577ef1e1bcc5dc82ff8804febb90af4811c5f7285b47ccf7a7d0",
+    "assets/design-system-page-BzUrPifP.js": "8a7b39236a8fde28b4064fac24ce8952fe311bb45470b9a033ed6d9178a2f250",
+    "assets/assistant-page-DjPIzHTH.js": "5e566fd26de5798d157e882d1700e0f4970b6e78fb63ec6869f20de2f735d01a",
+    "assets/file-preview-pdf-UfmK5ia8.js": "97559b7533a8d3cb963aa80dd9cce9c382c9bf6cea5b510219fc28449e463734",
     "assets/78-EUC-H-C42bVnG-.js": "4288b0cb9be1e628e5a6e06e1b48300182f32158bb2829392d9d7b4bd2edd4fd",
     "assets/78-EUC-V-DrXQhmwI.js": "0f2371998a2ad924e10dcb5c3e52f5b15e9d94b0ead4434c5885beb94ef6437b",
     "assets/78-H-CMIl2hob.js": "5f24ee9f44d0c3e7d2f44178ac08fbf471d67c2638b6317031221ac101ec4dc4",
@@ -5162,8 +5162,8 @@
     "brand/floral/SOURCES.md": "e00e5841a434638c9a5448e92bb9414b478aeedc6a529f4ffb26962543f934a1",
     "manifest.webmanifest": "622875799d46e27f61cdfa4a79315e7f8fe72ab406f298188ba12d04456bc2c9",
     "licenses/harness-MIT.txt": "ebb4f09972aee8608be255debaf78451a68e95c290f55c240dec2ecfa16ea6be",
-    "museum.html": "ab6acd727d84ee30022632ded2df26174918ee5db99706e4dabf6662d491d0ab",
-    "index.html": "ab6acd727d84ee30022632ded2df26174918ee5db99706e4dabf6662d491d0ab",
+    "museum.html": "bd8d07a07dca7f5373467fdc8e352060e18154fc963c8bd7030d8a4d23c69e6e",
+    "index.html": "bd8d07a07dca7f5373467fdc8e352060e18154fc963c8bd7030d8a4d23c69e6e",
     "licenses/texts/0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594.txt": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
     "licenses/texts/aa92ab5a472974865a96fd4a4e9c13bb41bf6fe1b309cb6b8da48bc9e19839a2.txt": "aa92ab5a472974865a96fd4a4e9c13bb41bf6fe1b309cb6b8da48bc9e19839a2",
     "licenses/texts/b578cdd2345840ada550bd12519533812320d5f1d21cf4c1c7e1b1b0a31c98b7.txt": "b578cdd2345840ada550bd12519533812320d5f1d21cf4c1c7e1b1b0a31c98b7",
