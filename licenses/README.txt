@@ -25,6 +25,7 @@ zod 4.6.5 [museum-product/node_modules/zod] MIT licenses/texts/3f1189b28e3866e0d
 随包素材缺少来源记录：assets/museum-logo-BITgEZM2.png
 随包素材缺少来源记录：assets/museum-logo-dark-CUsUtFRk.png
 随包素材缺少来源记录：manifest.webmanifest
+随包素材缺少来源记录：sw.js
 harness/apps/web/src/museum — 项目目录未附独立授权文本
 museum-product/ — 项目目录未附独立授权文本
 brand/museum-seal-mark.png — rights-confirmation-not-replaced

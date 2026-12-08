@@ -371,6 +371,20 @@
             { resourceType: 'file', id: documents[0].id, name: documents[0].name, lockedAt: instant(-1), lockedByName: '演示总管理员', reason: '财务核销终稿锁定' },
           ],
         });
+        case '/governance/global-search': {
+          const q = (query.get('q') || '').trim().toLowerCase();
+          if (!q) return json({ q: '', total: 0, groups: { projects: [], documents: [], photos: [], contacts: [], tasks: [], events: [] } });
+          const groups = {
+            projects: projects.filter(p => p.name.toLowerCase().includes(q)).slice(0, 5).map(p => ({ id: p.id, kind: 'project', title: p.name, subtitle: p.status, href: '#/projects?project=' + encodeURIComponent(p.id) })),
+            documents: documents.filter(d => d.name.toLowerCase().includes(q)).slice(0, 5).map(d => ({ id: d.id, kind: 'document', title: d.name, subtitle: '演示文档', href: '#/documents' })),
+            photos: photos.filter(p => p.name.toLowerCase().includes(q)).slice(0, 5).map(p => ({ id: p.id, kind: 'photo', title: p.name, subtitle: '项目照片', href: '#/photos' })),
+            contacts: contacts.filter(c => [c.name, c.company, c.title].some(v => (v || '').toLowerCase().includes(q))).slice(0, 5).map(c => ({ id: c.id, kind: 'contact', title: c.name, subtitle: [c.company, c.title].filter(Boolean).join(' · '), href: '#/contacts' })),
+            tasks: tasks.filter(t => t.name.toLowerCase().includes(q)).slice(0, 5).map(t => ({ id: t.id, kind: 'task', title: t.name, subtitle: t.status, href: '#/tasks' })),
+            events: [],
+          };
+          const total = Object.values(groups).reduce((n, arr) => n + arr.length, 0);
+          return json({ q, total, groups });
+        }
         case '/dispatch/inbox': return json({
           items: dispatch.filter(row => query.get('filter') === 'past' ? row.progress === 'done' : row.progress === 'open'), nextCursor: null,
         });
@@ -453,8 +467,9 @@
   }, true);
 })();
 </script>
-    <script type="module" crossorigin src="/assets/museum-BdfIHH8G.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/museum-kFdb5WU6.css">
+    <script type="module" crossorigin src="/assets/museum-B7UDuewm.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/vendor-react-BS7ISSr1.js">
+    <link rel="stylesheet" crossorigin href="/assets/museum-m8RDoUwC.css">
   </head>
   <body>
     <div id="root"></div>
