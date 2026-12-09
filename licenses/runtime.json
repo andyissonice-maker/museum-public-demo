@@ -1384,9 +1384,9 @@
       ]
     },
     {
-      "file": "assets/museum-o8fm6xmp.js",
+      "file": "assets/museum-BkqDF9Gn.js",
       "css": [
-        "assets/museum-CF14rnMv.css"
+        "assets/museum-DI2VAlGT.css"
       ],
       "modules": [
         {
@@ -1706,7 +1706,7 @@
         },
         {
           "source": "harness/apps/web/src/museum/data.ts",
-          "sha256": "d01bcab20e839f4891ae5c416e8954d3d9cb97693c91a925e082620ed3b3dfab",
+          "sha256": "c1598f830b86acb910b85f3f68b4826f4d23f75adbaa4ec6b90e182d886b3e2a",
           "owner": "harness/apps/web/src/museum"
         },
         {
@@ -1886,7 +1886,7 @@
         },
         {
           "source": "harness/apps/web/src/museum/claude-studio.css",
-          "sha256": "288590495443e7145ec7b1469b92ea206e6773f03418e99a8dbe16d7f8cfb52a",
+          "sha256": "c687e56bafd45edd0b72c5fc0bb79f675f9bdaf83d3198402841819c851cb60f",
           "owner": "harness/apps/web/src/museum"
         },
         {
@@ -1926,7 +1926,7 @@
         },
         {
           "source": "harness/apps/web/src/museum/studio-shell.tsx",
-          "sha256": "bcd3c665b0419d65d6be6969d15c0f142f453d51ef0f92b2b9fe91b576813be0",
+          "sha256": "4f0233546b9e72bb004a950734f126aa057569fffc3bdc048873896277c8c520",
           "owner": "harness/apps/web/src/museum"
         },
         {
@@ -1967,7 +1967,7 @@
       ]
     },
     {
-      "file": "assets/calendar-XGS-vzB2.js",
+      "file": "assets/calendar-H93-a6IQ.js",
       "css": [
         "assets/calendar-Db0mjlPZ.css"
       ],
@@ -2095,7 +2095,7 @@
       ]
     },
     {
-      "file": "assets/files-Ctl6IDSO.js",
+      "file": "assets/files-BOohrbkQ.js",
       "css": [],
       "modules": [
         {
@@ -2135,7 +2135,7 @@
         },
         {
           "source": "harness/apps/web/src/museum/file-revisions.tsx",
-          "sha256": "4e4206d7485bb39bff828e55f1df83523ca0b9eab09ff33077fa2eb2e874e8eb",
+          "sha256": "e67b064c50ca4c08d97fd561402526568919f7db24a936853b47cfc8f7d256ae",
           "owner": "harness/apps/web/src/museum"
         },
         {
@@ -2161,7 +2161,7 @@
       ]
     },
     {
-      "file": "assets/contacts-D-kUzoTm.js",
+      "file": "assets/contacts-BlaVIQuu.js",
       "css": [],
       "modules": [
         {
@@ -2233,7 +2233,7 @@
       ]
     },
     {
-      "file": "assets/finance-BLJ3EN8W.js",
+      "file": "assets/finance-BtUZFRbt.js",
       "css": [],
       "modules": [
         {
@@ -2249,7 +2249,7 @@
       ]
     },
     {
-      "file": "assets/wechat-CGopTeE_.js",
+      "file": "assets/wechat-D6rg6qm8.js",
       "css": [],
       "modules": [
         {
@@ -2260,7 +2260,7 @@
       ]
     },
     {
-      "file": "assets/photos-BEuy5KJW.js",
+      "file": "assets/photos-CGdPF71r.js",
       "css": [],
       "modules": [
         {
@@ -2290,13 +2290,13 @@
         },
         {
           "source": "harness/apps/web/src/museum/photos.tsx",
-          "sha256": "a6b3c686a5e5329951eaa9801a6f106b63fee59f0c7b06265624cb93cebb867b",
+          "sha256": "e80abc4956a71c6161c37f3971924ac65ccdbbb5bc1589e94ea855d960b218dc",
           "owner": "harness/apps/web/src/museum"
         }
       ]
     },
     {
-      "file": "assets/resource-tags-BOa8gKhO.js",
+      "file": "assets/resource-tags-DuZmkURI.js",
       "css": [],
       "modules": [
         {
@@ -2307,7 +2307,7 @@
       ]
     },
     {
-      "file": "assets/tasks-CYT1AhtX.js",
+      "file": "assets/tasks-PKYhsqBf.js",
       "css": [],
       "modules": [
         {
@@ -2318,28 +2318,28 @@
       ]
     },
     {
-      "file": "assets/notices-BGNmdrL6.js",
+      "file": "assets/notices-B3XyNAJ7.js",
       "css": [],
       "modules": [
         {
           "source": "harness/apps/web/src/museum/notices-model.ts",
-          "sha256": "4a3b0cdc497ed0e61845b60d9a86f82c4597ca943a90245911fe67ee6a858d2d",
+          "sha256": "247cecba6fed7a37d3bbf0759b179cb3615b3ac972528d6d8edd8ee9b0a9a047",
           "owner": "harness/apps/web/src/museum"
         },
         {
           "source": "harness/apps/web/src/museum/notices-inbox.ts",
-          "sha256": "c83b53c8cc1b8bd08a592fb70d3b6156db9d620dbb601cba9f547724b70952eb",
+          "sha256": "07fce28b4af8c671d364c1035ce7fd3448e2d2ddd31e31f449e535e658187472",
           "owner": "harness/apps/web/src/museum"
         },
         {
           "source": "harness/apps/web/src/museum/notices.tsx",
-          "sha256": "3c12251c4b44d0a2503aa7b9b87c4b73786e1737c56eba1d37b99f2877f9079d",
+          "sha256": "62ab0caf71fd8c023c0cc60b8b4c86adf4cca7d4e6fd29ba67c7264ea1319e5d",
           "owner": "harness/apps/web/src/museum"
         }
       ]
     },
     {
-      "file": "assets/account-BUceQzE-.js",
+      "file": "assets/account-BV1rk_0x.js",
       "css": [],
       "modules": [
         {
@@ -2370,9 +2370,14 @@
       ]
     },
     {
-      "file": "assets/projects-B7mApCX2.js",
+      "file": "assets/projects-Bh8DWQjS.js",
       "css": [],
       "modules": [
+        {
+          "source": "harness/apps/web/src/museum/project-brief-modal.tsx",
+          "sha256": "429463fa0c9043e2ac25c9162f44a674beeb33139297ef95e2fb14df1ccbc427",
+          "owner": "harness/apps/web/src/museum"
+        },
         {
           "source": "harness/apps/web/src/museum/projects-lifecycle.tsx",
           "sha256": "2df4b7b781e9c225b6fcd925e41c24e64afea0331254c87a4e224cc687aed4b0",
@@ -2390,13 +2395,13 @@
         },
         {
           "source": "harness/apps/web/src/museum/projects.tsx",
-          "sha256": "a11a189f8993b491221ebe438022d18649f7e9a888aeed7f411df88dcf381fcf",
+          "sha256": "41d348f38ebe9c2d5204f25c2eaeafc0175f3b30fbd082adb180b5d09cea05b1",
           "owner": "harness/apps/web/src/museum"
         }
       ]
     },
     {
-      "file": "assets/tasks-detail-DykDhaf7.js",
+      "file": "assets/tasks-detail-BimJnw2T.js",
       "css": [],
       "modules": [
         {
@@ -2417,7 +2422,7 @@
       ]
     },
     {
-      "file": "assets/intake-CSqz1Zjr.js",
+      "file": "assets/intake-D_iKGy9R.js",
       "css": [],
       "modules": [
         {
@@ -2428,7 +2433,7 @@
       ]
     },
     {
-      "file": "assets/twentyfirst-MoRRluu8.js",
+      "file": "assets/twentyfirst-DkpkhokJ.js",
       "css": [],
       "modules": [
         {
@@ -2439,7 +2444,7 @@
       ]
     },
     {
-      "file": "assets/admin-BxaO4Tx8.js",
+      "file": "assets/admin-BgFFX_fZ.js",
       "css": [
         "assets/admin-BewsXzln.css"
       ],
@@ -2486,7 +2491,7 @@
         },
         {
           "source": "harness/apps/web/src/museum/admin-employees.tsx",
-          "sha256": "efc89a22062fa43387c291be23f65382f50fde75806da55c70eae6516d53fcc4",
+          "sha256": "fee459c687f47b360ce615e89bc7bddbc6b3030ed28d99e56b1c68bbfbe0c81c",
           "owner": "harness/apps/web/src/museum"
         },
         {
@@ -2506,7 +2511,7 @@
         },
         {
           "source": "harness/apps/web/src/museum/admin-audit.tsx",
-          "sha256": "f9ce59ab61e5d2d2b22b8bd717da0b2ecf80bfe0d0aef570a5600ec307583220",
+          "sha256": "f31ef25e8437d7d2fc457172584ee8e0390d420f92d4f5f26c13f4fc284a7b98",
           "owner": "harness/apps/web/src/museum"
         },
         {
@@ -2567,7 +2572,7 @@
       ]
     },
     {
-      "file": "assets/admin-tags-locks-Dq-D5z8f.js",
+      "file": "assets/admin-tags-locks-1nQhP8HN.js",
       "css": [],
       "modules": [
         {
@@ -2578,7 +2583,7 @@
       ]
     },
     {
-      "file": "assets/governance-widgets-BZ5CdpOK.js",
+      "file": "assets/governance-widgets-DvT7USQr.js",
       "css": [],
       "modules": [
         {
@@ -2589,7 +2594,7 @@
       ]
     },
     {
-      "file": "assets/design-system-page-CZow7jv_.js",
+      "file": "assets/design-system-page-Bc9dIaV2.js",
       "css": [],
       "modules": [
         {
@@ -2600,7 +2605,7 @@
       ]
     },
     {
-      "file": "assets/assistant-page-B4eN2Pz0.js",
+      "file": "assets/assistant-page-CYv7W9Q2.js",
       "css": [
         "assets/assistant-page-C68AWvjU.css"
       ],
@@ -2623,7 +2628,7 @@
       ]
     },
     {
-      "file": "assets/file-preview-pdf-Diqd0sYm.js",
+      "file": "assets/file-preview-pdf-CIaP4ia-.js",
       "css": [],
       "modules": [
         {
@@ -3571,14 +3576,6 @@
       "sha256": "f8ace1f892b2bd9dc1792ba7f097fa7588f84fed48321480e04de5390828221f"
     },
     {
-      "file": "assets/jbig2-CNFLgX9F.wasm",
-      "source": "harness/node_modules/.pnpm/pdfjs-dist@6.3.289/node_modules/pdfjs-dist/wasm/jbig2.wasm",
-      "provenance": "https://registry.npmjs.org/pdfjs-dist/-/pdfjs-dist-6.3.289.tgz#package/wasm/jbig2.wasm",
-      "review": null,
-      "pdfjsGroup": "jbig2",
-      "sha256": "e6bee67724a7b5436fe8162638e3708cfc8d52b6342db69a49715e30ff27cfdc"
-    },
-    {
       "file": "assets/jbig2_nowasm_fallback-D8L9BQM0.js",
       "source": "harness/node_modules/.pnpm/pdfjs-dist@6.3.289/node_modules/pdfjs-dist/wasm/jbig2_nowasm_fallback.js",
       "provenance": "https://registry.npmjs.org/pdfjs-dist/-/pdfjs-dist-6.3.289.tgz#package/wasm/jbig2_nowasm_fallback.js",
@@ -3593,6 +3590,14 @@
       "review": null,
       "pdfjsGroup": "openjpeg",
       "sha256": "004a0e62db930ba9ff2a22212f4554d0bb57a0635a8287caf70f98117cee14ba"
+    },
+    {
+      "file": "assets/openjpeg_nowasm_fallback-CC9TZqJm.js",
+      "source": "harness/node_modules/.pnpm/pdfjs-dist@6.3.289/node_modules/pdfjs-dist/wasm/openjpeg_nowasm_fallback.js",
+      "provenance": "https://registry.npmjs.org/pdfjs-dist/-/pdfjs-dist-6.3.289.tgz#package/wasm/openjpeg_nowasm_fallback.js",
+      "review": null,
+      "pdfjsGroup": "openjpeg",
+      "sha256": "0f998419819da4491d8302222aa9e2ff2494685641aa2a6c21c3760c29f3e319"
     },
     {
       "file": "assets/qcms_bg-3PJi_GXR.wasm",
@@ -3619,12 +3624,12 @@
       "sha256": "7bcacc9f22cacf7e9b23866d2a6d1639693d40c7f144e41b7c69ed37ba9cbe8f"
     },
     {
-      "file": "assets/openjpeg_nowasm_fallback-CC9TZqJm.js",
-      "source": "harness/node_modules/.pnpm/pdfjs-dist@6.3.289/node_modules/pdfjs-dist/wasm/openjpeg_nowasm_fallback.js",
-      "provenance": "https://registry.npmjs.org/pdfjs-dist/-/pdfjs-dist-6.3.289.tgz#package/wasm/openjpeg_nowasm_fallback.js",
+      "file": "assets/jbig2-CNFLgX9F.wasm",
+      "source": "harness/node_modules/.pnpm/pdfjs-dist@6.3.289/node_modules/pdfjs-dist/wasm/jbig2.wasm",
+      "provenance": "https://registry.npmjs.org/pdfjs-dist/-/pdfjs-dist-6.3.289.tgz#package/wasm/jbig2.wasm",
       "review": null,
-      "pdfjsGroup": "openjpeg",
-      "sha256": "0f998419819da4491d8302222aa9e2ff2494685641aa2a6c21c3760c29f3e319"
+      "pdfjsGroup": "jbig2",
+      "sha256": "e6bee67724a7b5436fe8162638e3708cfc8d52b6342db69a49715e30ff27cfdc"
     },
     {
       "file": "assets/pdf.worker.min-Dswkl-cV.mjs",
@@ -3824,15 +3829,15 @@
     "assets/LiberationSans-BoldItalic-Bj53-jFw.ttf": "a224075ac17495ad0a3af3bc0a419ac0704a8b3fd1095456201fb9b095fc281d",
     "assets/LiberationSans-Italic-5QhGB3P9.ttf": "832b4406dbef23628800d3aaad21048534ac84d7e3ad955be83b8172ed8ef512",
     "assets/LiberationSans-Regular-cbskN6YR.ttf": "f8ace1f892b2bd9dc1792ba7f097fa7588f84fed48321480e04de5390828221f",
-    "assets/jbig2-CNFLgX9F.wasm": "e6bee67724a7b5436fe8162638e3708cfc8d52b6342db69a49715e30ff27cfdc",
     "assets/jbig2_nowasm_fallback-D8L9BQM0.js": "04c795a6657a4553a64b781ea3e85256203d913c3b71b72b85fa3ce00622f458",
     "assets/openjpeg-MeY6OQBn.wasm": "004a0e62db930ba9ff2a22212f4554d0bb57a0635a8287caf70f98117cee14ba",
+    "assets/openjpeg_nowasm_fallback-CC9TZqJm.js": "0f998419819da4491d8302222aa9e2ff2494685641aa2a6c21c3760c29f3e319",
     "assets/qcms_bg-3PJi_GXR.wasm": "663d86126d5f5fcb1c61490f94353e2a8375660b8c5498ab3ebab5a34b08800e",
     "assets/quickjs-eval-CRWuirmK.js": "fe7930418e869791ce892567dbd0bc4698152b7e550b5cefa553992c56ddc325",
     "assets/quickjs-eval-zJSp5SB4.wasm": "7bcacc9f22cacf7e9b23866d2a6d1639693d40c7f144e41b7c69ed37ba9cbe8f",
-    "assets/openjpeg_nowasm_fallback-CC9TZqJm.js": "0f998419819da4491d8302222aa9e2ff2494685641aa2a6c21c3760c29f3e319",
+    "assets/jbig2-CNFLgX9F.wasm": "e6bee67724a7b5436fe8162638e3708cfc8d52b6342db69a49715e30ff27cfdc",
     "assets/pdf.worker.min-Dswkl-cV.mjs": "8ab0e5e30031b4a06ecfddd5ae9562f0227f830ee7ec9ed1a968b134243d2386",
-    "assets/museum-CF14rnMv.css": "68918a8df7679e30350b5a15d346655711b59bb205697fc3a3ae54c2906fa17c",
+    "assets/museum-DI2VAlGT.css": "0119cc78a55cb5a58b447d7a3e97f94237b12711166282c098252463d8478b5d",
     "assets/calendar-Db0mjlPZ.css": "0b0dafcd91020da2d8b62d99cb76c648a3d165f23762fc1d27339f2fbbdcf306",
     "assets/admin-BewsXzln.css": "11e1fb5671586a81b51405cff681583c9fb3e5b2af7c3082aa1ce2ff63935f8d",
     "assets/assistant-page-C68AWvjU.css": "69d84cf35c943b3bf701762244f3bed4f535f28c45fb790b4189092c27559fc6",
@@ -3840,34 +3845,34 @@
     "assets/vendor-zip-CqqeNNXV.js": "311568267c12fe00f031dff66e8c0cc657bac9e476315fe1df394205859d2a22",
     "assets/vendor-zod-CK5yZT4f.js": "c333fd0b7830bb6c77b7bc1b493f767ae2eefa858883fa3250514e8d24456069",
     "assets/vendor-pdf-2BU0dqFB.js": "351495d40c276bc6a33e60b355c5e57a7942d8e93f5b775749a293af683a14e4",
-    "assets/museum-o8fm6xmp.js": "3b23ddd66c632eb30cfc3a1022ab6653c12744549ff408393a8518ba5e8bdc4d",
-    "assets/calendar-XGS-vzB2.js": "a868e29a1510bba8133a7b1b5211ef1b218339166fe2a270d9df78f0d7e524aa",
-    "assets/files-Ctl6IDSO.js": "514fc0b5ab9b900a6f7824bda10ed223ae4487b55513ee67abaa618d1d64791e",
-    "assets/contacts-D-kUzoTm.js": "2982d99bff13db6e63fe024507d32bf72a7e76d01ae999aca4dc27b527932308",
+    "assets/museum-BkqDF9Gn.js": "6413724e6c62f7b83865bdbb4044947f2f884d161b9a25c67023e0221561f14f",
+    "assets/calendar-H93-a6IQ.js": "8676d7c58704b001b1fb6018db2ada6b266f9ec708844e928d225450f677d029",
+    "assets/files-BOohrbkQ.js": "84d380efe4f6cf547103d90f42e20f52d74abce451cf0c9592e43d5863025362",
+    "assets/contacts-BlaVIQuu.js": "b3aa24d065eeadf1363a7eb5c1b0b34e18e9907b1cde2bfb544077e0058cab3d",
     "assets/api-Te56Z5iG.js": "9e61f506057b042f6d9f644429c733c450c7eff6720f0f162bc883c5dc9295c5",
-    "assets/finance-BLJ3EN8W.js": "717ac2a21ed8cb4b16ef7db9e7281f6a31c32dc24d213eff3e8476e77ac659cc",
-    "assets/wechat-CGopTeE_.js": "565c7d0485bf5c1a923dfc26f97baff6a2daf27ccad190ae57fac584c81560a1",
-    "assets/photos-BEuy5KJW.js": "889fcbcad176a2402efe7ddf57e8eae58710ca8a336ba71c890e240442472f6a",
-    "assets/resource-tags-BOa8gKhO.js": "106f9fe85f98898d496ee304231744fde62d3639cfcad66dbb081a9116262f74",
-    "assets/tasks-CYT1AhtX.js": "0a2dcac0918e2538db83f0af22348c017ec68d5f82fd5e163d52f557c20160b8",
-    "assets/notices-BGNmdrL6.js": "7eccdac2d3f6c147104cd1ba3b8350cba36d851f8813731154d4deb8446b031b",
-    "assets/account-BUceQzE-.js": "dc688a4ad114f4cc415e34df2b4ca44a88929232170b20a94cce4b9c0e1563fd",
-    "assets/projects-B7mApCX2.js": "4b7d9f923172fa105d4d1f31b082afd7c5ee10b9ba9d21aa39c6cdc377f37db3",
-    "assets/tasks-detail-DykDhaf7.js": "96433c507cef4ae8cf2f774cb6e406b4250a09c911d5da798b9c4ab66ab39064",
-    "assets/intake-CSqz1Zjr.js": "c6fcd3580e99418fdb7bf85936caf6aca61dcae7dd6396f88929d195f7b82181",
-    "assets/twentyfirst-MoRRluu8.js": "596947d2daf088d3969d3aea5b757ff001cf0efcc5d68dccc1e96b88343fac9b",
-    "assets/admin-BxaO4Tx8.js": "90c1dee7f8b44552c31e87c67fb6d912592ebde5a310b61d830ad95c6fbf6ab6",
-    "assets/admin-tags-locks-Dq-D5z8f.js": "416a5021372f99cc82fd208ebaea02bf8ade16af7e47c8f7772a6b333cce8ace",
-    "assets/governance-widgets-BZ5CdpOK.js": "0997b9236f077106ce2ee5e102a2bc125d86ad17353b37a90d0ed3677c7ef5c3",
-    "assets/design-system-page-CZow7jv_.js": "39b50b09aeea65dd686e4d8637e88ade17586bc79e140de8390db47a49584eed",
-    "assets/assistant-page-B4eN2Pz0.js": "66eecf8010d6759e4616a1b5351b444512346d4d8798ce3f40b4c07ff55f3d70",
-    "assets/file-preview-pdf-Diqd0sYm.js": "f422a56d8b04f7d8f1512031403a27dad095d56b13c3cd8936f6af0858963221",
+    "assets/finance-BtUZFRbt.js": "b32fba359e4965021c4c3b1ce4cc4cb25ad610c8d993bd396e48847efe48fc4b",
+    "assets/wechat-D6rg6qm8.js": "986ff29cfe35eb06b4bb79e319066f28b0def50c5a54b5e5876b061feb9f86f8",
+    "assets/photos-CGdPF71r.js": "fe3e7521e8c5124f59f5f61d92c4a48b8dddef89f6ba123958f72772d2a5e7f8",
+    "assets/resource-tags-DuZmkURI.js": "f6f4b4c6c93da84aea8bcd6b345081186ed86e2c221ff4a094506da191344451",
+    "assets/tasks-PKYhsqBf.js": "729bbc9216d6be57ae371810fd6efc02eabe70ddbfe03e0ffacb211358c40418",
+    "assets/notices-B3XyNAJ7.js": "3e98ed5875ef25ddd60409c9cc06f3842e2a9222ecf71603b5e4ef39040b9905",
+    "assets/account-BV1rk_0x.js": "c401a8cb4700930b6a99fb6659934051281205c387aa91274c3dcff93a07f93f",
+    "assets/projects-Bh8DWQjS.js": "89260ab3f04a2a238b3ce6988746f97a60b8f36cab50b9e13f4d52c9490fddd4",
+    "assets/tasks-detail-BimJnw2T.js": "320cc5db7e0c25f15ea90e91140970d26e77d7462b90acecdacc2a083a4bf69b",
+    "assets/intake-D_iKGy9R.js": "0525bdcbf483e45667b8488d905d780a90caa670c93b4757dd8712f28c1e5e6a",
+    "assets/twentyfirst-DkpkhokJ.js": "e7938b0f5a40ee05a6c8560bef1bf2a02c40bdcb170d950fbf0929fd5d2a2df7",
+    "assets/admin-BgFFX_fZ.js": "d21d41e571f1790840649d9bf54016237912cfca18e51b1ad0789ef05415ae0e",
+    "assets/admin-tags-locks-1nQhP8HN.js": "bb255d9dff9aedba30b52cfdf956b9708d7a5d7d53f8ca523e6eb2f5d4687015",
+    "assets/governance-widgets-DvT7USQr.js": "b6cf8e7aa661be27e53787c696443b7ed8dc1cb5c64a5a8fc184c6884b6b7206",
+    "assets/design-system-page-Bc9dIaV2.js": "7a884809f74c55203bf3237a267d12ccc2d783a913731e928eae91dd23a0648f",
+    "assets/assistant-page-CYv7W9Q2.js": "3c76471acf70f543933e9e4cee95a7cdb027c33a3db771791ed53939952803c3",
+    "assets/file-preview-pdf-CIaP4ia-.js": "75aa5076580b9c8a018db18f81ddd39a9898b5a8f8ffd434ec94ba44cedc9886",
     "brand/museum-seal-mark.png": "c54a452e3e4652533f77e5d717e8023afc82f367ea869323ea8e333f3bb07517",
     "manifest.webmanifest": "622875799d46e27f61cdfa4a79315e7f8fe72ab406f298188ba12d04456bc2c9",
     "sw.js": "aaf730d1c224e704b62efc67e8084cb03754edefca490811557c6168de5401b8",
     "licenses/harness-MIT.txt": "ebb4f09972aee8608be255debaf78451a68e95c290f55c240dec2ecfa16ea6be",
-    "museum.html": "0f7bfcd0957502186d9b6b0b61af450f9f89955c2fd62cf38c612601b8f12e61",
-    "index.html": "0f7bfcd0957502186d9b6b0b61af450f9f89955c2fd62cf38c612601b8f12e61",
+    "museum.html": "384f92c56d43b6dc8600c6b0eada3692d7d96e23c3b0b43183b0fc5d1bea1055",
+    "index.html": "384f92c56d43b6dc8600c6b0eada3692d7d96e23c3b0b43183b0fc5d1bea1055",
     "licenses/texts/0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594.txt": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
     "licenses/texts/aa92ab5a472974865a96fd4a4e9c13bb41bf6fe1b309cb6b8da48bc9e19839a2.txt": "aa92ab5a472974865a96fd4a4e9c13bb41bf6fe1b309cb6b8da48bc9e19839a2",
     "licenses/texts/b578cdd2345840ada550bd12519533812320d5f1d21cf4c1c7e1b1b0a31c98b7.txt": "b578cdd2345840ada550bd12519533812320d5f1d21cf4c1c7e1b1b0a31c98b7",
