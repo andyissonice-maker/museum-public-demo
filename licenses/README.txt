@@ -29,7 +29,3 @@ zod 4.6.5 [museum-product/node_modules/zod] MIT licenses/texts/3f1189b28e3866e0d
 harness/apps/web/src/museum — 项目目录未附独立授权文本
 museum-product/ — 项目目录未附独立授权文本
 brand/museum-seal-mark.png — rights-confirmation-not-replaced
-brand/floral/magnolia-v2.webp — generated-artwork-publication-review
-brand/floral/camellia-v2.webp — generated-artwork-publication-review
-brand/floral/lotus-v2.webp — generated-artwork-publication-review
-brand/floral/login-bouquet-poster-v2.webp — 原始花束的发布授权未随附
